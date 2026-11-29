@@ -1,0 +1,17 @@
+# Compilação e IDE
+/out/
+/build/
+/dist/
+/target/
+/nbproject/private/
+*.class
+*.jar
+# Configurações privadas
+.env
+.env.*
+!.env.example
+*.local.properties
+*.pem
+*.key
+# Exportações de dados
+*.csv
